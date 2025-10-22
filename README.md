@@ -16,7 +16,7 @@ The project is centered on:
 
 View the deployed version of the project:
 
-### [**Live Demo: My Bike Landing Page**](https://maevalar.github.io/the-met-landing-page/)
+### [**Live Demo: The Met Landing Page**](https://maevalar.github.io/the-met-landing-page/)
 
 ### [**View design on Figma**](https://www.figma.com/design/lSR1m42L9YwzQwzzxKwHpw/THE-MET?node-id=8590-416)
 
@@ -82,6 +82,6 @@ Make sure you have installed:
 
 #### Name: Ivan Kolesnyk
 
-#### GitHub: [github.com/jeolinna](https://github.com/Maevalar)
+#### GitHub: [github.com/Maevalar](https://github.com/Maevalar)
 
 #### LinkedIn: [\[LinkedIn Link\]](https://www.linkedin.com/in/ivan-kolesnyk-68626338a/)
